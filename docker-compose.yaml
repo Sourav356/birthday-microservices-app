@@ -6,7 +6,7 @@ services:
     container_name: birthday-db
     environment:
       POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: Sourav@26
+      POSTGRES_PASSWORD: **use your own password here**
       POSTGRES_DB: userdb
     volumes:
       - ./init.sql:/docker-entrypoint-initdb.d/init.sql
